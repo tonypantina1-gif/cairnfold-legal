@@ -1,14 +1,23 @@
 # Not medical advice
 
-Last updated: 10 November 2026
+Last updated: 14 December 2026
 
 **Cairnfold helps your family keep track of care. It does not give medical advice, and it is not a substitute for a doctor, nurse, pharmacist or other health professional.**
 
 ## In an emergency
 
-**Call 999** (or 112) in the UK, or your local emergency number. Don't wait for Cairnfold, a message or a family member.
+**Call your local emergency number straight away.** Don't wait for Cairnfold, a message or a family member. The Crisis Card shows the number for the country your iPhone is set to, and tapping it asks before calling.
 
-For urgent help that isn't an emergency, call **NHS 111** or visit 111.nhs.uk.
+- **UK:** 999 or 112. For urgent help that isn't an emergency, call **NHS 111** or visit 111.nhs.uk.
+- **Ireland:** 112 or 999.
+- **United States and Canada:** 911. In most Canadian provinces, 811 gives health advice.
+- **Australia:** 000 (or 112 from a mobile). For health advice, healthdirect on 1800 022 222.
+- **New Zealand:** 111. For health advice, Healthline on 0800 611 116.
+- **South Africa:** 10177 for an ambulance, or 112 from a mobile.
+- **India:** 112, or 108 for an ambulance.
+- **Singapore:** 995. **Hong Kong:** 999. **Philippines:** 911.
+- **Ghana and Malta:** 112. **Kenya:** 999 or 112.
+- **Anywhere else:** your local emergency number.
 
 ## What Cairnfold does and doesn't do
 
